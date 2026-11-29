@@ -426,6 +426,7 @@ Made with ❤️ using **CodeHub Sync**
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2409-count-days-spent-together](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2409-count-days-spent-together) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3264-final-array-state-after-k-multiplication-operations-i) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 ## Number Theory
 |  |
 | ------- |
