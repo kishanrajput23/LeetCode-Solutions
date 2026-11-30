@@ -483,10 +483,12 @@ Made with ❤️ using **CodeHub Sync**
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [0155-min-stack](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0155-min-stack) |
 ## Design
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/kishanrajput23/LeetCode-Solutions/tree/master/Solutions/0146-lru-cache) |
+| [0155-min-stack](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0155-min-stack) |
 ## Doubly-Linked List
 |  |
 | ------- |
