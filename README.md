@@ -382,6 +382,7 @@ Made with ❤️ using **CodeHub Sync**
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2333-minimum-sum-of-squared-difference) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2089-find-target-indices-after-sorting-array) |
+| [1201-ugly-number-iii](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1201-ugly-number-iii) |
 ## Math
 |  |
 | ------- |
@@ -427,6 +428,7 @@ Made with ❤️ using **CodeHub Sync**
 | [2409-count-days-spent-together](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2409-count-days-spent-together) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3264-final-array-state-after-k-multiplication-operations-i) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1201-ugly-number-iii](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1201-ugly-number-iii) |
 ## Number Theory
 |  |
 | ------- |
@@ -434,6 +436,7 @@ Made with ❤️ using **CodeHub Sync**
 | [3658-gcd-of-odd-and-even-sums](https://github.com/kishanrajput23/LeetCode-Solutions/tree/master/Solutions/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/kishanrajput23/LeetCode-Solutions/tree/master/Solutions/3867-sum-of-gcd-of-formed-pairs) |
 | [2413-smallest-even-multiple](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2413-smallest-even-multiple) |
+| [1201-ugly-number-iii](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1201-ugly-number-iii) |
 ## Linked List
 |  |
 | ------- |
@@ -708,6 +711,7 @@ Made with ❤️ using **CodeHub Sync**
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1863-sum-of-all-subset-xor-totals) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1201-ugly-number-iii](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1201-ugly-number-iii) |
 
 ## Geometry
 |  |
@@ -774,4 +778,24 @@ Made with ❤️ using **CodeHub Sync**
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0014-longest-common-prefix) |
+
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1201-ugly-number-iii) |
+
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1201-ugly-number-iii) |
+
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1201-ugly-number-iii) |
+
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
