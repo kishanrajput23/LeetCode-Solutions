@@ -318,6 +318,7 @@ Made with ❤️ using **CodeHub Sync**
 | [0014-longest-common-prefix](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0014-longest-common-prefix) |
 | [1389-create-target-array-in-the-given-order](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1389-create-target-array-in-the-given-order) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3264-final-array-state-after-k-multiplication-operations-i) |
+| [0739-daily-temperatures](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0739-daily-temperatures) |
 ## Sliding Window
 |  |
 | ------- |
@@ -487,6 +488,7 @@ Made with ❤️ using **CodeHub Sync**
 | [1021-remove-outermost-parentheses](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [0155-min-stack](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0155-min-stack) |
+| [0739-daily-temperatures](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0739-daily-temperatures) |
 ## Design
 |  |
 | ------- |
@@ -798,4 +800,9 @@ Made with ❤️ using **CodeHub Sync**
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1201-ugly-number-iii) |
+
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
