@@ -489,11 +489,13 @@ Made with ❤️ using **CodeHub Sync**
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [0155-min-stack](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0739-daily-temperatures) |
+| [0232-implement-queue-using-stacks](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0232-implement-queue-using-stacks) |
 ## Design
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/kishanrajput23/LeetCode-Solutions/tree/master/Solutions/0146-lru-cache) |
 | [0155-min-stack](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0232-implement-queue-using-stacks) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -805,4 +807,9 @@ Made with ❤️ using **CodeHub Sync**
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0739-daily-temperatures) |
+
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
