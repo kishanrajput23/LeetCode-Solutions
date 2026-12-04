@@ -234,6 +234,7 @@ Made with ❤️ using **CodeHub Sync**
 | [0008-string-to-integer-atoi](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0008-string-to-integer-atoi) |
 | [2409-count-days-spent-together](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2409-count-days-spent-together) |
 | [0014-longest-common-prefix](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0014-longest-common-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3884-first-matching-character-from-both-ends) |
 ## Counting
 |  |
 | ------- |
@@ -364,6 +365,7 @@ Made with ❤️ using **CodeHub Sync**
 | [0005-longest-palindromic-substring](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0005-longest-palindromic-substring) |
 | [3794-reverse-string-prefix](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3794-reverse-string-prefix) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2824-count-pairs-whose-sum-is-less-than-target) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
 | ------- |
