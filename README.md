@@ -235,6 +235,7 @@ Made with ❤️ using **CodeHub Sync**
 | [2409-count-days-spent-together](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2409-count-days-spent-together) |
 | [0014-longest-common-prefix](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0014-longest-common-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3884-first-matching-character-from-both-ends) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3561-resulting-string-after-adjacent-removals) |
 ## Counting
 |  |
 | ------- |
@@ -475,6 +476,7 @@ Made with ❤️ using **CodeHub Sync**
 | [1929-concatenation-of-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1929-concatenation-of-array) |
 | [1389-create-target-array-in-the-given-order](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1389-create-target-array-in-the-given-order) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3264-final-array-state-after-k-multiplication-operations-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
 | ------- |
@@ -492,6 +494,7 @@ Made with ❤️ using **CodeHub Sync**
 | [0155-min-stack](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0739-daily-temperatures) |
 | [0232-implement-queue-using-stacks](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0232-implement-queue-using-stacks) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3561-resulting-string-after-adjacent-removals) |
 ## Design
 |  |
 | ------- |
