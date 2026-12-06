@@ -236,6 +236,7 @@ Made with ❤️ using **CodeHub Sync**
 | [0014-longest-common-prefix](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0014-longest-common-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3884-first-matching-character-from-both-ends) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3561-resulting-string-after-adjacent-removals) |
+| [2000-reverse-prefix-of-word](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2000-reverse-prefix-of-word) |
 ## Counting
 |  |
 | ------- |
@@ -367,6 +368,7 @@ Made with ❤️ using **CodeHub Sync**
 | [3794-reverse-string-prefix](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3794-reverse-string-prefix) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3884-first-matching-character-from-both-ends) |
+| [2000-reverse-prefix-of-word](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2000-reverse-prefix-of-word) |
 ## Enumeration
 |  |
 | ------- |
@@ -495,6 +497,7 @@ Made with ❤️ using **CodeHub Sync**
 | [0739-daily-temperatures](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0739-daily-temperatures) |
 | [0232-implement-queue-using-stacks](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0232-implement-queue-using-stacks) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3561-resulting-string-after-adjacent-removals) |
+| [2000-reverse-prefix-of-word](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2000-reverse-prefix-of-word) |
 ## Design
 |  |
 | ------- |
