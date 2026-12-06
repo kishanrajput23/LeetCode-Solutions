@@ -237,6 +237,7 @@ Made with ❤️ using **CodeHub Sync**
 | [3884-first-matching-character-from-both-ends](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3884-first-matching-character-from-both-ends) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3561-resulting-string-after-adjacent-removals) |
 | [2000-reverse-prefix-of-word](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2000-reverse-prefix-of-word) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1662-check-if-two-string-arrays-are-equivalent) |
 ## Counting
 |  |
 | ------- |
@@ -323,6 +324,7 @@ Made with ❤️ using **CodeHub Sync**
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3264-final-array-state-after-k-multiplication-operations-i) |
 | [0739-daily-temperatures](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0739-daily-temperatures) |
 | [1313-decompress-run-length-encoded-list](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1313-decompress-run-length-encoded-list) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1662-check-if-two-string-arrays-are-equivalent) |
 ## Sliding Window
 |  |
 | ------- |
