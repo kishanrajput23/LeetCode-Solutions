@@ -322,6 +322,7 @@ Made with ❤️ using **CodeHub Sync**
 | [1389-create-target-array-in-the-given-order](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1389-create-target-array-in-the-given-order) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3264-final-array-state-after-k-multiplication-operations-i) |
 | [0739-daily-temperatures](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0739-daily-temperatures) |
+| [1313-decompress-run-length-encoded-list](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1313-decompress-run-length-encoded-list) |
 ## Sliding Window
 |  |
 | ------- |
