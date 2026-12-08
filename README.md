@@ -326,6 +326,7 @@ Made with ❤️ using **CodeHub Sync**
 | [0739-daily-temperatures](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0739-daily-temperatures) |
 | [1313-decompress-run-length-encoded-list](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1313-decompress-run-length-encoded-list) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1662-check-if-two-string-arrays-are-equivalent) |
+| [2256-minimum-average-difference](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2256-minimum-average-difference) |
 ## Sliding Window
 |  |
 | ------- |
@@ -692,6 +693,7 @@ Made with ❤️ using **CodeHub Sync**
 | [3904-smallest-stable-index-ii](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3904-smallest-stable-index-ii) |
 | [2574-left-and-right-sum-differences](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2574-left-and-right-sum-differences) |
 | [1480-running-sum-of-1d-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1480-running-sum-of-1d-array) |
+| [2256-minimum-average-difference](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2256-minimum-average-difference) |
 
 ## Nim Game
 |  |
