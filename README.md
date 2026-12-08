@@ -238,6 +238,7 @@ Made with ❤️ using **CodeHub Sync**
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3561-resulting-string-after-adjacent-removals) |
 | [2000-reverse-prefix-of-word](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2000-reverse-prefix-of-word) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1662-check-if-two-string-arrays-are-equivalent) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Counting
 |  |
 | ------- |
@@ -626,6 +627,7 @@ Made with ❤️ using **CodeHub Sync**
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3727-maximum-alternating-sum-of-squares) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3723-maximize-sum-of-squares-of-digits) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 
 ## Dynamic Programming
 |  |
@@ -641,6 +643,7 @@ Made with ❤️ using **CodeHub Sync**
 | [0032-longest-valid-parentheses](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0678-valid-parenthesis-string) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 
 ## Game Theory
 |  |
