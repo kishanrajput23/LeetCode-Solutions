@@ -440,6 +440,7 @@ Made with ❤️ using **CodeHub Sync**
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3264-final-array-state-after-k-multiplication-operations-i) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1201-ugly-number-iii](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1201-ugly-number-iii) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2520-count-the-digits-that-divide-a-number) |
 ## Number Theory
 |  |
 | ------- |
