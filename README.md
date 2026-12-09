@@ -671,6 +671,7 @@ Made with ❤️ using **CodeHub Sync**
 | [2629-function-composition](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2629-function-composition) |
 | [3963-create-grid-with-exactly-one-path](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3963-create-grid-with-exactly-one-path) |
 | [2666-allow-one-function-call](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2666-allow-one-function-call) |
+| [2635-apply-transform-over-each-element-in-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2635-apply-transform-over-each-element-in-array) |
 
 ## Minimax
 |  |
