@@ -239,6 +239,7 @@ Made with ❤️ using **CodeHub Sync**
 | [2000-reverse-prefix-of-word](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2000-reverse-prefix-of-word) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1662-check-if-two-string-arrays-are-equivalent) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1967-number-of-strings-that-appear-as-substrings-in-word) |
 ## Counting
 |  |
 | ------- |
@@ -327,6 +328,7 @@ Made with ❤️ using **CodeHub Sync**
 | [1313-decompress-run-length-encoded-list](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1313-decompress-run-length-encoded-list) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1662-check-if-two-string-arrays-are-equivalent) |
 | [2256-minimum-average-difference](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2256-minimum-average-difference) |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1967-number-of-strings-that-appear-as-substrings-in-word) |
 ## Sliding Window
 |  |
 | ------- |
