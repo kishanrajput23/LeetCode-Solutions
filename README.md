@@ -190,6 +190,7 @@ Made with ❤️ using **CodeHub Sync**
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [0001-two-sum](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0001-two-sum) |
+| [2295-replace-elements-in-an-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2295-replace-elements-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -329,6 +330,7 @@ Made with ❤️ using **CodeHub Sync**
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1662-check-if-two-string-arrays-are-equivalent) |
 | [2256-minimum-average-difference](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2256-minimum-average-difference) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2295-replace-elements-in-an-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2295-replace-elements-in-an-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -487,6 +489,7 @@ Made with ❤️ using **CodeHub Sync**
 | [1389-create-target-array-in-the-given-order](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1389-create-target-array-in-the-given-order) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3561-resulting-string-after-adjacent-removals) |
+| [2295-replace-elements-in-an-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2295-replace-elements-in-an-array) |
 ## Stack
 |  |
 | ------- |
