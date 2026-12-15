@@ -554,6 +554,7 @@ Made with ❤️ using **CodeHub Sync**
 | [0700-search-in-a-binary-search-tree](https://github.com/kishanrajput23/LeetCode-Solutions/tree/master/Solutions/0700-search-in-a-binary-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2265-count-nodes-equal-to-average-of-subtree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -569,6 +570,7 @@ Made with ❤️ using **CodeHub Sync**
 | [0662-maximum-width-of-binary-tree](https://github.com/kishanrajput23/LeetCode-Solutions/tree/master/Solutions/0662-maximum-width-of-binary-tree) |
 | [3310-remove-methods-from-project](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3310-remove-methods-from-project) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2265-count-nodes-equal-to-average-of-subtree) |
+| [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -588,6 +590,7 @@ Made with ❤️ using **CodeHub Sync**
 | [0700-search-in-a-binary-search-tree](https://github.com/kishanrajput23/LeetCode-Solutions/tree/master/Solutions/0700-search-in-a-binary-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2265-count-nodes-equal-to-average-of-subtree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -600,6 +603,7 @@ Made with ❤️ using **CodeHub Sync**
 | [0662-maximum-width-of-binary-tree](https://github.com/kishanrajput23/LeetCode-Solutions/tree/master/Solutions/0662-maximum-width-of-binary-tree) |
 | [3310-remove-methods-from-project](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3310-remove-methods-from-project) |
 | [0301-remove-invalid-parentheses](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0301-remove-invalid-parentheses) |
+| [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
