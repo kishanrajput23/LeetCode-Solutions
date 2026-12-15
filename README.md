@@ -446,6 +446,7 @@ Made with ❤️ using **CodeHub Sync**
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1201-ugly-number-iii](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1201-ugly-number-iii) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2520-count-the-digits-that-divide-a-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Number Theory
 |  |
 | ------- |
@@ -726,6 +727,7 @@ Made with ❤️ using **CodeHub Sync**
 | [1720-decode-xored-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1720-decode-xored-array) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3644-maximum-k-to-sort-a-permutation) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1342-number-of-steps-to-reduce-a-number-to-zero) |
 
 ## Backtracking
 |  |
