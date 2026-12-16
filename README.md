@@ -191,6 +191,7 @@ Made with ❤️ using **CodeHub Sync**
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [0001-two-sum](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/0001-two-sum) |
 | [2295-replace-elements-in-an-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2295-replace-elements-in-an-array) |
+| [2367-number-of-arithmetic-triplets](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2367-number-of-arithmetic-triplets) |
 ## String
 |  |
 | ------- |
@@ -332,6 +333,7 @@ Made with ❤️ using **CodeHub Sync**
 | [2256-minimum-average-difference](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2256-minimum-average-difference) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2295-replace-elements-in-an-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2295-replace-elements-in-an-array) |
+| [2367-number-of-arithmetic-triplets](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2367-number-of-arithmetic-triplets) |
 ## Sliding Window
 |  |
 | ------- |
@@ -379,6 +381,7 @@ Made with ❤️ using **CodeHub Sync**
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3884-first-matching-character-from-both-ends) |
 | [2000-reverse-prefix-of-word](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2000-reverse-prefix-of-word) |
+| [2367-number-of-arithmetic-triplets](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2367-number-of-arithmetic-triplets) |
 ## Enumeration
 |  |
 | ------- |
@@ -387,6 +390,7 @@ Made with ❤️ using **CodeHub Sync**
 | [1863-sum-of-all-subset-xor-totals](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1863-sum-of-all-subset-xor-totals) |
 | [3483-unique-3-digit-even-numbers](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3483-unique-3-digit-even-numbers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2778-sum-of-squares-of-special-elements) |
+| [2367-number-of-arithmetic-triplets](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2367-number-of-arithmetic-triplets) |
 ## Binary Search
 |  |
 | ------- |
