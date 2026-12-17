@@ -334,6 +334,7 @@ Made with ❤️ using **CodeHub Sync**
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2295-replace-elements-in-an-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2295-replace-elements-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2367-number-of-arithmetic-triplets) |
+| [2974-minimum-number-game](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2974-minimum-number-game) |
 ## Sliding Window
 |  |
 | ------- |
@@ -364,6 +365,7 @@ Made with ❤️ using **CodeHub Sync**
 | [3727-maximum-alternating-sum-of-squares](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3727-maximum-alternating-sum-of-squares) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2089-find-target-indices-after-sorting-array) |
+| [2974-minimum-number-game](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2974-minimum-number-game) |
 ## Two Pointers
 |  |
 | ------- |
@@ -496,6 +498,7 @@ Made with ❤️ using **CodeHub Sync**
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3561-resulting-string-after-adjacent-removals) |
 | [2295-replace-elements-in-an-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2295-replace-elements-in-an-array) |
+| [2974-minimum-number-game](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2974-minimum-number-game) |
 ## Stack
 |  |
 | ------- |
@@ -621,6 +624,7 @@ Made with ❤️ using **CodeHub Sync**
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/master/Solutions/1464-maximum-product-of-two-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2333-minimum-sum-of-squared-difference) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3264-final-array-state-after-k-multiplication-operations-i) |
+| [2974-minimum-number-game](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2974-minimum-number-game) |
 ## Counting Sort
 |  |
 | ------- |
