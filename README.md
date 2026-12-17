@@ -335,6 +335,7 @@ Made with ❤️ using **CodeHub Sync**
 | [2295-replace-elements-in-an-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2295-replace-elements-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2367-number-of-arithmetic-triplets) |
 | [2974-minimum-number-game](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2974-minimum-number-game) |
+| [1534-count-good-triplets](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1534-count-good-triplets) |
 ## Sliding Window
 |  |
 | ------- |
@@ -393,6 +394,7 @@ Made with ❤️ using **CodeHub Sync**
 | [3483-unique-3-digit-even-numbers](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3483-unique-3-digit-even-numbers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2778-sum-of-squares-of-special-elements) |
 | [2367-number-of-arithmetic-triplets](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2367-number-of-arithmetic-triplets) |
+| [1534-count-good-triplets](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1534-count-good-triplets) |
 ## Binary Search
 |  |
 | ------- |
