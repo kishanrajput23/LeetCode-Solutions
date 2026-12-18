@@ -244,6 +244,7 @@ Made with ❤️ using **CodeHub Sync**
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1844-replace-all-digits-with-characters](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1844-replace-all-digits-with-characters) |
 | [1773-count-items-matching-a-rule](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1773-count-items-matching-a-rule) |
+| [1528-shuffle-string](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1528-shuffle-string) |
 ## Counting
 |  |
 | ------- |
@@ -338,6 +339,7 @@ Made with ❤️ using **CodeHub Sync**
 | [2974-minimum-number-game](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2974-minimum-number-game) |
 | [1534-count-good-triplets](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1534-count-good-triplets) |
 | [1773-count-items-matching-a-rule](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1773-count-items-matching-a-rule) |
+| [1528-shuffle-string](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1528-shuffle-string) |
 ## Sliding Window
 |  |
 | ------- |
