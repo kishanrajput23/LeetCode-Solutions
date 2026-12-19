@@ -245,6 +245,7 @@ Made with ❤️ using **CodeHub Sync**
 | [1844-replace-all-digits-with-characters](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1844-replace-all-digits-with-characters) |
 | [1773-count-items-matching-a-rule](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1773-count-items-matching-a-rule) |
 | [1528-shuffle-string](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1528-shuffle-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1961-check-if-string-is-a-prefix-of-array) |
 ## Counting
 |  |
 | ------- |
@@ -340,6 +341,7 @@ Made with ❤️ using **CodeHub Sync**
 | [1534-count-good-triplets](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1534-count-good-triplets) |
 | [1773-count-items-matching-a-rule](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1773-count-items-matching-a-rule) |
 | [1528-shuffle-string](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1528-shuffle-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1961-check-if-string-is-a-prefix-of-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -389,6 +391,7 @@ Made with ❤️ using **CodeHub Sync**
 | [3884-first-matching-character-from-both-ends](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/3884-first-matching-character-from-both-ends) |
 | [2000-reverse-prefix-of-word](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2000-reverse-prefix-of-word) |
 | [2367-number-of-arithmetic-triplets](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/2367-number-of-arithmetic-triplets) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kishanrajput23/LeetCode-Solutions/tree/main/Solutions/1961-check-if-string-is-a-prefix-of-array) |
 ## Enumeration
 |  |
 | ------- |
