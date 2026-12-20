@@ -8,7 +8,9 @@
   <a href="https://leetcode.com/u/kishan_rajput23/">
     <img src="https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
   </a>
-  <img src="https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus" alt="Language" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/Automation-CodeHub%20Sync-success?style=for-the-badge" alt="Automation" />
 </p>
 
@@ -33,27 +35,27 @@ Every solution is **automatically committed** using my Chrome extension **CodeHu
 
 ## 📂 Repository Structure
 
-Each problem gets its own numbered folder inside `Solutions/`, named `XXXX-problem-title`.
+Each problem gets its own numbered folder inside `Solutions/`, named `XXXX-problem-title`. Every accepted solution is kept as a separate numbered file (`_1`, `_2`, …), so a new approach or language never overwrites an earlier one.
 
 ```text
 LeetCode-Solutions/
 │
 ├── Solutions/
-│   ├── Java/                          # Java solutions
-│   ├── Python/                        # Python solutions
-│   │
-│   ├── 0003-longest-substring-without-repeating-characters/
+│   ├── 0001-two-sum/
 │   │   ├── README.md
-│   │   └── 0003-longest-substring-without-repeating-characters.cpp
+│   │   ├── 0001-two-sum_1.cpp        # first accepted solution
+│   │   └── 0001-two-sum_2.py         # another approach / language
 │   │
 │   ├── 0007-reverse-integer/
 │   │   ├── README.md
-│   │   └── 0007-reverse-integer.cpp
+│   │   └── 0007-reverse-integer.cpp  # older solutions have no _N suffix
 │   │
-│   └── ...                            # more numbered problem folders
+│   ├── ...                           # more numbered problem folders
+│   │
+│   ├── Java/                         # earlier Java solutions (added manually)
+│   └── Python/                       # earlier Python solutions (added manually)
 │
-├── README.md
-└── stats.json
+└── README.md
 ```
 
 Each problem directory contains:
@@ -81,13 +83,14 @@ Extracts:
 • Description
 • Difficulty
 • Tags
+• Runtime & Memory
 • Accepted Code
             │
             ▼
 Creates Folder Structure
             │
             ▼
-Commits & Pushes to GitHub
+One Commit per Accepted Solution
 ```
 
 No manual uploads required.
@@ -107,10 +110,11 @@ No manual uploads required.
 ## ✨ Features
 
 - ✅ Automatic GitHub synchronization
-- ✅ Organized topic-wise repository
+- ✅ One folder per problem, numbered by LeetCode problem ID
+- ✅ Every distinct solution kept — nothing is overwritten
 - ✅ Problem description included
 - ✅ Accepted solutions only
-- ✅ Clean folder hierarchy
+- ✅ Runtime & memory in every commit message
 - ✅ Continuous updates
 
 ---
@@ -144,7 +148,7 @@ This repository helps me:
 **Kishan Kumar Rai**
 
 - GitHub: https://github.com/kishanrajput23
-- LeetCode: https://leetcode.com/u/kishanrajput23/
+- LeetCode: https://leetcode.com/u/kishan_rajput23/
 
 ---
 
